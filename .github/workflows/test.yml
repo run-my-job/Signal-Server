@@ -1,14 +1,9 @@
 name: Service CI
 
-on:
-  pull_request:
-  push:
-    branches-ignore:
-      - gh-pages
-
+on: push
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     container: ubuntu:22.04
     timeout-minutes: 20
 
